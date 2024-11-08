@@ -1,1 +1,1 @@
-d
+[Back home](https://github.com/mbeware/InstallMyStuff/wiki)
